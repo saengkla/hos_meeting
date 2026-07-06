@@ -4,7 +4,7 @@ import { useAuth } from '../../hooks/useAuth';
 import { getInitials, getRoleThai } from '../../utils/helpers';
 import Footer from './Footer';
 
-const API_BASE = (process.env.REACT_APP_API_URL || 'http://localhost:5000/api').replace('/api', '');
+const API_BASE = (process.env.REACT_APP_API_URL || 'http://10.1.0.4:5000/api').replace('/api', '');
 
 const NavItem = ({ to, icon, label }: { to: string; icon: string; label: string }) => (
   <NavLink

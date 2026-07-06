@@ -12,6 +12,7 @@ const allowedOrigins = [
   'http://localhost:3000',
   'http://localhost:3001',
   'http://127.0.0.1:3000',
+  'http://10.1.0.4:3000',
 ];
 
 app.use(cors({
